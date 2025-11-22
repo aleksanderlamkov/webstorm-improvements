@@ -78,7 +78,7 @@
    ```
     1.1  Внутренний файл `index.js`:
     - File Name: `${NAME}/index`
-    - Extension: `jsx`
+    - Extension: `js`
     - Code:
     ```jsx
     import ${NAME} from './${NAME}'
@@ -114,7 +114,7 @@
    ```
    2.1  Внутренний файл `index.js`:
     - File Name: `${NAME}/index`
-    - Extension: `jsx`
+    - Extension: `js`
     - Code:
     ```jsx
     import ${NAME} from './${NAME}'
